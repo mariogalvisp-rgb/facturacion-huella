@@ -5550,6 +5550,12 @@
                         fin = dateToISO(new Date(hoy.getFullYear(), 10, 30));
                         mesSeleccionado = null;
                         break;
+                    case 'diciembre':
+                        // Diciembre 1 a Diciembre 31, año actual
+                        inicio = dateToISO(new Date(hoy.getFullYear(), 11, 1));
+                        fin = dateToISO(new Date(hoy.getFullYear(), 11, 31));
+                        mesSeleccionado = null;
+                        break;
                     case 'trimestre':
                         // Últimos 3 meses desde hoy
                         const hace3meses = new Date(hoy);
