@@ -5539,9 +5539,9 @@
                         mesSeleccionado = null;
                         break;
                     case 'octubre':
-                        // Octubre 1 a Octubre 31, 2026 (o hasta hoy si no hemos llegado)
+                        // Octubre 1 a Octubre 31, 2026
                         inicio = dateToISO(new Date(2026, 9, 1));
-                        fin = dateToISO(hoy);
+                        fin = dateToISO(new Date(2026, 9, 31));
                         mesSeleccionado = null;
                         break;
                     case 'noviembre':
